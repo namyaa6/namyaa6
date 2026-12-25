@@ -13,3 +13,6 @@
 Interested in: data-centric ML, hybrid retrieval, PEFT, LLM safety and evaluation, reliable AI systems.
 
 namyajain6@gmail.com · [LinkedIn](https://www.linkedin.com/in/namyajain6)
+
+
+[Portfolio website](https://namya-jain.vercel.app/): selected projects, technical case studies and experience.
